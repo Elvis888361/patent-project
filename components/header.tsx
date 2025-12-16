@@ -1,17 +1,19 @@
 import { Button } from "@/components/ui/button"
 import Link from "next/link"
+import Image from "next/image"
 
 export function Header() {
   return (
     <header className="border-b border-border bg-card">
       <div className="container mx-auto px-4 py-4 flex items-center justify-between">
         <div className="flex items-center gap-3">
-          <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center">
-            <span className="text-primary-foreground font-bold text-sm">AR</span>
+          <div className="w-12 h-12 rounded-lg overflow-hidden flex items-center justify-center bg-muted">
+            <Image src="/favicon-128x128.png" alt="AskReza Logo" width={48} height={48} className="object-contain" />
           </div>
+          {/* </CHANGE> */}
           <div>
             <h1 className="text-lg font-semibold text-foreground">AskReza™</h1>
-            <p className="text-xs text-muted-foreground">Patents</p>
+            <p className="text-xs text-muted-foreground">patents.askreza.ai</p>
           </div>
         </div>
         <Link

@@ -144,7 +144,7 @@ export function Chat() {
               />
             </svg>
           </div>
-          <h2 className="text-2xl font-semibold mb-2 text-foreground">Welcome to AskReza Patents</h2>
+          <h2 className="text-2xl font-semibold mb-2 text-foreground">Welcome to patents.askreza.ai</h2>
           <p className="text-muted-foreground max-w-md">
             Ask questions about patents, patent law, or intellectual property. Get instant AI-powered assistance.
           </p>
@@ -185,6 +185,35 @@ export function Chat() {
             {isLoading ? <Loader2 className="h-5 w-5 animate-spin" /> : <Send className="h-5 w-5" />}
           </Button>
         </div>
+        <p className="text-xs text-muted-foreground text-center mt-3">
+          AI chatbot can make mistakes.{" "}
+          <a
+            href="https://askreza.ai/terms.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline hover:text-foreground"
+          >
+            Terms
+          </a>
+          ,{" "}
+          <a
+            href="https://askreza.ai/privacy.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline hover:text-foreground"
+          >
+            Privacy Policy
+          </a>
+          ,{" "}
+          <a
+            href="https://askreza.ai/cookies.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline hover:text-foreground"
+          >
+            Cookie Policy
+          </a>
+        </p>
       </form>
     </div>
   )

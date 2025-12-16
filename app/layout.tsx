@@ -7,10 +7,17 @@ const _geist = Geist({ subsets: ["latin"] })
 const _geistMono = Geist_Mono({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "AskReza™ – Patents | AI-Powered Patent Research",
+  title: "patents.askreza.ai | AI-Powered Patent Research",
   description:
     "Get instant AI-powered assistance for patent research, patent law, and intellectual property questions.",
   generator: "patents.askreza.ai",
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/favicon-128x128.png", sizes: "128x128", type: "image/png" },
+      { url: "/favicon-256x256.png", sizes: "256x256", type: "image/png" },
+    ],
+  },
 }
 
 export const viewport: Viewport = {

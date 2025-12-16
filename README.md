@@ -15,23 +15,23 @@ AI-powered patent research chatbot frontend built with Next.js.
 
 Create a `.env.local` file based on `.env.example`:
 
-\`\`\`bash
+```bash
 BACKEND_URL=http://rezamind.zap2.org:8000
 API_KEY=your_api_key_here
-\`\`\`
+```
 
 ## Development
 
-\`\`\`bash
+```bash
 npm install
 npm run dev
-\`\`\`
+```
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ## Docker Deployment
 
-\`\`\`bash
+```bash
 # Build the image
 docker build -t patents-askreza-frontend .
 
@@ -40,7 +40,7 @@ docker run -p 3000:3000 \
   -e BACKEND_URL=http://rezamind.zap2.org:8000 \
   -e API_KEY=your_api_key_here \
   patents-askreza-frontend
-\`\`\`
+```
 
 ## Production Deployment on VPS
 
