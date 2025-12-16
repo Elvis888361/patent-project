@@ -54,7 +54,7 @@ export function Chat() {
     setIsLoading(true)
 
     // Reload ads (simulated)
-    console.log("[askreza] Ad reload triggered")
+    console.log("[v0] Ad reload triggered")
 
     try {
       const response = await fetch("/api/chat", {
@@ -118,7 +118,7 @@ export function Chat() {
       // Start 5-second cooldown
       setCooldownRemaining(5)
     } catch (error) {
-      console.error("[askreza] Error:", error)
+      console.error("[v0] Error:", error)
       const errorMessage: Message = {
         id: (Date.now() + 1).toString(),
         role: "assistant",

@@ -23,7 +23,7 @@ export async function POST(req: NextRequest) {
     })
 
     if (!response.ok) {
-      console.error("[askreza] Backend error:", response.status, response.statusText)
+      console.error("[v0] Backend error:", response.status, response.statusText)
       return new Response("Backend error", { status: response.status })
     }
 
@@ -44,7 +44,7 @@ export async function POST(req: NextRequest) {
             controller.enqueue(value)
           }
         } catch (error) {
-          console.error("[askreza] Streaming error:", error)
+          console.error("[v0] Streaming error:", error)
           controller.error(error)
         } finally {
           controller.close()
@@ -60,7 +60,7 @@ export async function POST(req: NextRequest) {
       },
     })
   } catch (error) {
-    console.error("[askreza] API route error:", error)
+    console.error("[v0] API route error:", error)
     return new Response("Internal server error", { status: 500 })
   }
 }
